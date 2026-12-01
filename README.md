@@ -1,3 +1,4 @@
 # FIELDNOTE
 Image Search Engine that uses Wikipedia API
-Adding more files sson
+Adding more files soon
+YOLO badge!!
