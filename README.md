@@ -1,2 +1,2 @@
 # FIELDNOTE
-Image Search Engine
+Image Search Engine that uses Wikipedia API
